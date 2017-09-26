@@ -1,3 +1,16 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
 <div align="center"><img src="https://github.com/matheusns/Pyshark-Calculator/blob/master/icons/shark-305004_640.png"></div> 
 
 <p align="center">
@@ -24,5 +37,5 @@ Pyshark is an open source scientific calculator, that can help out students and 
 
   * [Ubuntu 14.04.5 LTS (Trusty)](http://releases.ubuntu.com/14.04/) 
   * [Python 2.7](https://www.python.org/download/releases/2.7/) 
-  * [QT4](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment)
-  * [PyQT4](https://github.com/opencv/opencv)
+  * [QT4](https://www1.qt.io/download-open-source/)
+  * [PyQT4](https://pypi.python.org/pypi/PyQt4)
